@@ -8,7 +8,7 @@
   "deploy_dir": "/Users/howie/Documents/ChatGPT/嘟嘟AI开发/PalmPlanet/dist",
   "build_cmd": "npm ci && npm run build",
   "git_ref": "main",
-  "last_deployed_commit": "53b427b14b3a5db2077b42761048a0cad3f56c3a",
-  "last_deployed_at": "2026-12-02T21:02:00+08:00",
-  "note": "Vite 构建（tsc --noEmit && vite build），产物在 dist/；发布时 source_path 指向仓库根、path 指向 dist"
+  "last_deployed_commit": "d1e8daac63bccb1898f51952f53f90d55889c74e",
+  "last_deployed_at": "2026-12-02T21:02:54+08:00",
+  "note": "Vite 构建（tsc --noEmit && vite build），产物在 dist/；发布时 source_path 指向仓库根、path 指向 dist；2026-12-02 从当前源码重新构建并恢复上线（旧地址 ri183musby7tx 已 404）"
 }
