@@ -1,0 +1,14 @@
+{
+  "project_name": "PalmPlanet",
+  "node_id": "459956390393086",
+  "url": "https://palmplanet.space.mcode.cn",
+  "old_url": "https://ri183musby7tx.space.mcode.cn",
+  "old_url_status": "2026-12-02 实测 404（drive 节点改名后旧地址下线）",
+  "source_path": "/Users/howie/Documents/ChatGPT/嘟嘟AI开发/PalmPlanet",
+  "deploy_dir": "/Users/howie/Documents/ChatGPT/嘟嘟AI开发/PalmPlanet/dist",
+  "build_cmd": "npm ci && npm run build",
+  "git_ref": "main",
+  "last_deployed_commit": "53b427b14b3a5db2077b42761048a0cad3f56c3a",
+  "last_deployed_at": "2026-12-02T21:02:00+08:00",
+  "note": "Vite 构建（tsc --noEmit && vite build），产物在 dist/；发布时 source_path 指向仓库根、path 指向 dist"
+}
