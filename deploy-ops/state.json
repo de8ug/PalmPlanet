@@ -4,15 +4,17 @@
   "branch": "main",
   "deploy_dir": "/Users/howie/Documents/ChatGPT/嘟嘟AI开发/PalmPlanet/hao-copybook/dist",
   "source_path": "/Users/howie/Documents/ChatGPT/嘟嘟AI开发/PalmPlanet/hao-copybook",
-  "url": "https://g3c6t60xrchve.space.mcode.cn",
+  "url": "https://hao-zi.space.mcode.cn",
   "node_id": "463688691769509",
-  "last_deployed_sha": "fcb4166db5e3f907ac9a99dd4ab30622c38ce70c",
-  "last_deployed_at": "2026-11-16T01:14:59+08:00",
+  "last_deployed_sha": "e82cea6381783b8afb5157dc35691ac45fb7e05b",
+  "last_deployed_at": "2026-12-02T19:56:16+08:00",
   "monitor": {
     "schedule": "0 10 */3 * *",
     "timezone": "Asia/Shanghai",
     "cron_id": "780e31a8-df86-4ea3-af9c-aef78d45df6b",
     "note": "每 3 天 10:00 检查远端 main；有更新则用同一 node_id 原地更新，URL 不变"
   },
-  "last_deployed_note": "同步 fcb4166：新增第2/3/4册可编辑预设（站��生成），移除预生成 downloads/*.pdf；同一 node_id 原地更新"
+  "last_deployed_note": "同步 e82cea6：A4 练习页填满 + 恢复一年级第2/3/4册词表(book2/3/4.json)；同时原 URL 已 404，改用新地址 hao-zi.space.mcode.cn（同一 node_id 原地更新）",
+  "old_url": "https://g3c6t60xrchve.space.mcode.cn",
+  "old_url_status": "2026-12-02 实测 404（drive 节点改名后旧地址下线，非代码问题）"
 }
